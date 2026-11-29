@@ -70,6 +70,7 @@ Pastikan Node.js sudah terinstal, kemudian jalankan perintah berikut melalui ter
 cd project2
 node server.js
 ```
+![BASH](screenshots/run-nodeJS.png)
 
 Server berjalan pada:
 
