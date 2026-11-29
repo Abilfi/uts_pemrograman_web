@@ -1,0 +1,19 @@
+info:
+  name: "PUT "
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:3000/api/informasi/5
+  body:
+    type: json
+    data: '{"judul":"Karir Baru"}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
