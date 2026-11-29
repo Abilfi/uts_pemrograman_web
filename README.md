@@ -90,13 +90,13 @@ Server berjalan pada:
 Pengujian endpoint dilakukan menggunakan Postman atau Bruno.
 
 #### GET - Semua Data
-![GET All](screenshots/api-get-all.png)
+![GET All](screenshots/api-get-all-1.png)
 
 #### GET - Data Berdasarkan ID
 ![GET by ID](screenshots/api-get-one.png)
 
 #### POST - Tambah Data
-![POST](screenshots/api-post.png)
+![POST](screenshots/api-post-1.png)
 
 #### PUT - Ubah Data
 ![PUT](screenshots/api-put.png)
