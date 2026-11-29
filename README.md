@@ -1,6 +1,10 @@
 # UTS Pemrograman Web
 
-**NPM / Nama / Kelas:** isi dengan identitas Anda
+**Nama**: Abil Fida Ismail
+
+**NIM**: 24552011148
+
+**Kelas**: TIF-RP-24-E-CNS
 
 Repository ini berisi Project 1 dan Project 2.
 
