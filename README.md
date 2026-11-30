@@ -104,9 +104,3 @@ Pengujian endpoint dilakukan menggunakan Postman atau Bruno.
 
 #### DELETE - Hapus Data
 ![DELETE](screenshots/api-delete.png)
-
----
-
-## Penutup
-
-Dokumentasi ini dibuat untuk menjelaskan struktur project, cara menjalankan aplikasi, daftar endpoint API, serta hasil pengujian dari Project 1 dan Project 2.
